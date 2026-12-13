@@ -40,7 +40,7 @@
     "@types/node": "14.18.63",
     "@types/pg": "7.14.6",
     "@types/tape": "4.13.4",
-    "dotenv": "8.6.0",
+    "dotenv": "18.0.10",
     "coveralls": "3.1.1",
     "nyc": "15.1.0",
     "tap-spec": "5.0.0",
